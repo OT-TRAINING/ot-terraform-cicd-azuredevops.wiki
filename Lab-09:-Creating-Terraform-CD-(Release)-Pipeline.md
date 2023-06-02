@@ -11,3 +11,4 @@
 ![image](https://user-images.githubusercontent.com/99440004/173724642-f4b269df-fb0f-4cd7-a0c8-a06c5e92434b.png)
 ### Enable for CD Trigger & configure for Main branch as build branch
 
+[Next -> Lab 10](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-10:-Auto-Approval-For-Terraform-Apply)
