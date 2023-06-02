@@ -21,3 +21,5 @@
 ## Step 7: Now you're all set to create new tasks for your pipeline
 ### You can navigate to Add Tasks and add various tasks under your pipeline as per your requirements
 ![image](https://user-images.githubusercontent.com/99440004/173701245-5d33adad-93cf-4b3c-b3ed-e277ea154780.png)
+
+[Next -> Lab 3](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-04:-Installing-Dependencies)
