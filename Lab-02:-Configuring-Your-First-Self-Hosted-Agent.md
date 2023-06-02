@@ -48,3 +48,5 @@ And you're done with your ADO Self Hosted Agent Configuration
 ![image](https://user-images.githubusercontent.com/99440004/173691913-2a39ebd9-e5ff-4795-b2a0-9aa81f95b7a0.png)
 ![image](https://user-images.githubusercontent.com/99440004/173691970-9a4f7de8-a206-4477-8cf9-b3a7eab1c7f2.png)
 ![image](https://user-images.githubusercontent.com/99440004/173692005-94c091b9-70ce-4b7a-bf7d-2d998f770d69.png)
+
+[Next -> Lab 3](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-03:-Create-Your-CI-Pipeline)
