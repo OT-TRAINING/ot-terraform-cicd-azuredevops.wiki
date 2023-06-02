@@ -76,3 +76,5 @@ steps:
 
 
 ``` 
+
+[Next -> Lab 9](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-09:-Creating-Terraform-CD-(Release)-Pipeline)
