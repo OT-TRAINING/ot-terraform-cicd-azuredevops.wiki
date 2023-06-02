@@ -70,3 +70,5 @@ steps:
 
 
 ```
+
+[Next -> Lab 6](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-06:-Terraform-Security-Compliance,-Linting,-Cost-Estimation-&-Cost-Difference)
