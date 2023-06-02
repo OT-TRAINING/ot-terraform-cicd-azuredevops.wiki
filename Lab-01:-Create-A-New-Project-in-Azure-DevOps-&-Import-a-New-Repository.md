@@ -15,3 +15,5 @@
 
 ### Your repo will look like this:
 ![image](https://user-images.githubusercontent.com/99440004/173685381-edb8319e-5500-45a4-9b39-f22e25fb0bf7.png)
+
+[Next -> Lab 2](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-02:-Configuring-Your-First-Self-Hosted-Agent)
