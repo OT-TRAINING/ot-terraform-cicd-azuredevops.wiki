@@ -147,3 +147,5 @@ steps:
   condition: succeededOrFailed()
 
 ``` 
+
+[Next -> Lab 7](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-07:-Generating-&-Uploading-Logs)
