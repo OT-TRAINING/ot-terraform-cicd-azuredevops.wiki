@@ -77,3 +77,5 @@ steps:
     environmentServiceNameAzureRM: 'Opstree-PoCs (4c93ad0c-1cbc-4230-8418-f8df57418f3c)'
 
 ```
+
+[Next -> Lab 12](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-12:-Configuring-Branching-Policy-in-Azure-Repos)
