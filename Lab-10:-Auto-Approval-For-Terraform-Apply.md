@@ -74,3 +74,5 @@ steps:
     environmentServiceNameAzureRM: 'Opstree-PoCs (4c93****************3c)'
 
 ```
+
+[Next -> Lab 11](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-11:-Manual-Approval-For-Terraform-Destroy)
