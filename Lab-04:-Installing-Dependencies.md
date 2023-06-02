@@ -81,3 +81,5 @@ steps:
 
 
 ```
+
+[Next -> Lab 5](https://github.com/OT-TRAINING/ot-terraform-cicd-azuredevops/wiki/Lab-05:-Terraform-Initializing,-Validating-&-Planning)
